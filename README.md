@@ -78,7 +78,7 @@ python scripts/03_load_sqlite.py
 python scripts/04_run_kpis.py
 python scripts/05_robustness_checks.py
 ```
-Open `dashboard/defect_analytics.pbix` in Power BI Desktop (free, Windows), or view `dashboard/defect_analytics.pdf`.
+Open `dashboard/defect_analytics.pbix` in Power BI Desktop (free, Windows), or see the screenshots above.
 
 ## Tech stack
 Python (requests, pandas) · SQLite · SQL (CTEs, joins, window functions: `SUM() OVER`, `LAG()`) · Power BI (DAX, data modelling)
