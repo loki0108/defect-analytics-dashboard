@@ -1,0 +1,11 @@
+component,total_bugs,critical_bugs,pct_critical_in_component,share_of_all_critical_pct
+streams,655,163,24.9,16.5
+clients,496,140,28.2,14.2
+core,472,150,31.8,15.2
+connect,391,72,18.4,7.3
+consumer,328,117,35.7,11.8
+unit tests,235,123,52.3,12.4
+kraft,143,47,32.9,4.8
+mirrormaker,128,15,11.7,1.5
+producer,120,28,23.3,2.8
+admin,108,38,35.2,3.8

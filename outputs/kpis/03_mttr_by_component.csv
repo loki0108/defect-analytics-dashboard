@@ -1,0 +1,18 @@
+component,fixed_bugs,mttr_days
+mirrormaker,52,304.5
+producer,43,194.1
+unit tests,130,190.3
+core,190,176.4
+admin,47,170.6
+connect,236,160.7
+controller,42,157.9
+clients,252,137.4
+streams,441,132.4
+tools,26,107.3
+consumer,180,82.7
+security,28,80.6
+system tests,39,76.5
+kraft,88,69.9
+documentation,41,65.1
+tiered-storage,20,64.2
+group-coordinator,24,28.5
